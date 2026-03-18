@@ -9,5 +9,5 @@ document.getElementById("loginForm")?.addEventListener("submit", function(e) {
 document.getElementById("signupForm")?.addEventListener("submit", function(e) {
   e.preventDefault();
   alert("Account Created!");
-  window.location.href = "login.html";
+ window.location.href = "index.html";
 });
